@@ -1,6 +1,16 @@
-# Raspberry Pi Zero W GPIO
+# Raspberry Pi
+
+## GPIO
 
 ![Raspberry GPIO Pinout Diagram](https://github.com/Nanich87/raspberry-gnss-rtk-ublox-neo-6m/blob/master/images/gpio/GPIO-Pinout-Diagram-2.png)
+
+## Raspberry Pi Zero
+
+![Raspberry GPIO Pinout Diagram](https://github.com/Nanich87/raspberry-gnss-rtk-ublox-neo-6m/blob/master/images/raspberry-pi-zero.jpg)
+
+## Raspberry Pi Zero W
+
+![Raspberry GPIO Pinout Diagram](https://github.com/Nanich87/raspberry-gnss-rtk-ublox-neo-6m/blob/master/images/raspberry-pi-zero-w.jpg)
 
 # GY-GPSV3-NEO
 
